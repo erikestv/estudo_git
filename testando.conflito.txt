@@ -1,3 +1,10 @@
 
-01. Editando a mesma linha : 
+<<<<<< HEAD (teo)
+01. Editando a mesma linha : (edito essa linha)
+02. Editando a mesma linha : (edito essa linha)
+=======
+01. Editando a mesma linha : (ana edito essa linha)
 02. Editando a mesma linha :
+>>>>>> ana 
+
+--so da conflito se edita a mesma linha
